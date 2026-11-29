@@ -16,13 +16,13 @@ Di sini, saya mengumpulkan berbagai studi kasus analisis data yang saya kerjakan
 
 Berikut adalah beberapa studi kasus yang bisa kamu jelajahi di repositori ini:
 
-### 1. [Nama Proyek Pertama, misal: Analisis Retensi & Performa Penjualan E-Commerce]
-> **Konteks:** Tim bisnis ingin mengetahui produk mana yang paling menguntungkan dan bagaimana pola pembelian ulang pelanggan dalam 6 bulan terakhir.
+### 1. [Retail Sales & Customer Behavior Analysis]
+> **Konteks:** Manajemen ingin memahami kontribusi kategori dan produk terhadap pendapatan, pola pembelian ulang pelanggan, serta performa wilayah dan pembatalan pesanan selama Januari 2024 – Desember 2025.
 
-* **Highlight Query:** Menggunakan `CTE` bertingkat, `RANK()`, dan perhitungan *Month-over-Month (MoM) Growth*.
+* **Highlight Query:** Menggunakan CTE untuk perhitungan bertahap, LAG() untuk pertumbuhan year-over-year, COUNT(*) FILTER (WHERE ...) untuk repeat rate dan cancellation rate, serta JOIN tiga hingga empat tabel.
 * **Key Insight:**
-  * 20% kategori produk menyumbang hampir 65% total pendapatan.
-  * Tingkat retensi pelanggan turun signifikan setelah bulan ke-2, sehingga perlu promo *repeat order*.
+  * Kategori Elektronik (1 dari 5 kategori, sekitar 20%) menyumbang sekitar 65% total pendapatan selesai (Rp46.870.000 dari Rp72.387.000).
+  *Pendapatan naik 5,81% pada 2025 dibanding 2024, dengan 90% pelanggan melakukan pembelian lebih dari sekali.
 * 🔗 **[Lihat Query & Penjelasan Lengkap](./folder-proyek-1)**
 
 ---
