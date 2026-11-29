@@ -23,7 +23,7 @@ Berikut adalah beberapa studi kasus yang bisa kamu jelajahi di repositori ini:
 * **Key Insight:**
   * Kategori Elektronik (1 dari 5 kategori, sekitar 20%) menyumbang sekitar 65% total pendapatan selesai (Rp46.870.000 dari Rp72.387.000).
   * Pendapatan naik 5,81% pada 2025 dibanding 2024, dengan 90% pelanggan melakukan pembelian lebih dari sekali.
-* 🔗 **[Lihat Query & Penjelasan Lengkap](./folder-proyek-1)**
+* 🔗 **[Lihat Query & Penjelasan Lengkap](https://github.com/tonidwi/Retail-Sales-Customer-Behavior-Analysis/blob/main/Retail%20Sales%20%26%20Customer%20Behavior/README.md)**
 
 ---
 
