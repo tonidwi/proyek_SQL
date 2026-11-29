@@ -6,9 +6,8 @@ Di sini, saya mengumpulkan berbagai studi kasus analisis data yang saya kerjakan
 ---
 
 ## 🛠️ Tech Stack & Tools
-* **Database Engine:** PostgreSQL / MySQL *(sesuaikan dengan yang kamu pakai)*
+* **Database Engine:** PostgreSQL 
 * **SQL Concepts:** `JOIN`, `CTE (WITH)`, `Window Functions`, `Subqueries`, `Aggregations`, `Case When`
-* **Visualisasi & Pendukung:** Excel / Power BI / Python *(opsional, hapus jika murni SQL)*
 
 ---
 
@@ -50,8 +49,8 @@ Berikut adalah beberapa studi kasus yang bisa kamu jelajahi di repositori ini:
 
 ## 💡 Cara Membaca Repositori Ini
 Setiap folder proyek di atas sudah dilengkapi dengan:
-1. **`dataset/`** — Sumber data atau skema tabel (ERD) yang digunakan.
-2. **`queries.sql`** — Kumpulan query yang sudah diberi komentar penjelasan di tiap langkahnya.
+1. **`sql/`** — Sumber data atau skema tabel (ERD) yang digunakan.
+2. **`analisis.sql`** — Kumpulan query yang sudah diberi komentar penjelasan di tiap langkahnya.
 3. **`README.md`** — Ringkasan masalah, pendekatan analisis, dan hasil temuan utama.
 
 ---
