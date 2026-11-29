@@ -19,10 +19,10 @@ Berikut adalah beberapa studi kasus yang bisa kamu jelajahi di repositori ini:
 ### 1. [Retail Sales & Customer Behavior Analysis]
 > **Konteks:** Manajemen ingin memahami kontribusi kategori dan produk terhadap pendapatan, pola pembelian ulang pelanggan, serta performa wilayah dan pembatalan pesanan selama Januari 2024 – Desember 2025.
 
-* **Highlight Query:** Menggunakan CTE untuk perhitungan bertahap, LAG() untuk pertumbuhan year-over-year, COUNT(*) FILTER (WHERE ...) untuk repeat rate dan cancellation rate, serta JOIN tiga hingga empat tabel.
+* **Highlight Query:** Menggunakan `CTE` untuk perhitungan bertahap, `LAG()` untuk pertumbuhan *year-over-year*, `COUNT(*) FILTER (WHERE ...)` untuk *repeat rate* dan *cancellation rate*, serta `JOIN` tiga hingga empat tabel.
 * **Key Insight:**
   * Kategori Elektronik (1 dari 5 kategori, sekitar 20%) menyumbang sekitar 65% total pendapatan selesai (Rp46.870.000 dari Rp72.387.000).
-  *Pendapatan naik 5,81% pada 2025 dibanding 2024, dengan 90% pelanggan melakukan pembelian lebih dari sekali.
+  * Pendapatan naik 5,81% pada 2025 dibanding 2024, dengan 90% pelanggan melakukan pembelian lebih dari sekali.
 * 🔗 **[Lihat Query & Penjelasan Lengkap](./folder-proyek-1)**
 
 ---
